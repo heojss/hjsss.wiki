@@ -1,17 +1,16 @@
 **아두이노 설치**
-[[https://www.arduino.cc/en/software|https://www.arduino.cc/en/software]]
+
+
+
+![화면 캡처 2023-03-16 212349](https://user-images.githubusercontent.com/127475991/225623983-11e23a1b-a6b3-4d09-a196-72c6716c8ef9.png)
 
  
-![화면 캡처 2023-03-16 212349](https://user-images.githubusercontent.com/127475991/225620346-8b199af5-4c0c-4506-b974-4f48b1c8213a.png)
-
-
-
 
 2.**usb 드라이버 설치 및 포트 설정**
  
     **드라이버를 설치했음에도 인식이 되지 않음 **
 
-![장치관리자](https://user-images.githubusercontent.com/127475991/225619567-1fc27c9a-ad65-4635-9e71-20553bf611eb.png)
+![장치관리자](https://user-images.githubusercontent.com/127475991/225624034-6805838b-ae6a-4cf1-8619-33adb9c65128.png)
 
 장치관리자에서 인식되지않은 포트를 드라이버 업데이트를 통해 인식 성공 
 
@@ -24,6 +23,6 @@
 **내부 LED 점멸 영상**
 
 
+![(1) gif](https://user-images.githubusercontent.com/127475991/225623587-36e740cc-6584-498b-944a-c4147d07837f.gif)
 
-![https://user-images.githubusercontent.com/127475991/225621761-a6173089-5d93-4bde-9451-737ce5c32077.mp4]
 
